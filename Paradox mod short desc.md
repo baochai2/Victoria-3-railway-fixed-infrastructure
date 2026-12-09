@@ -1,0 +1,1 @@
+This mod based on mod Goose's Railway Fix that makes railway infrastructure depend on building level instead of railway workforce and fix bugs when using Transportation principle of power bloc.
